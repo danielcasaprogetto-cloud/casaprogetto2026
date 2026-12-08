@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Georgia', serif;
+}
+
+.font-georgia {
+  font-family: 'Georgia', serif;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.hero-carousel-card {
+  transform: translate(calc(-50% + var(--mobile-shift)), -50%) scale(var(--mobile-scale));
+}
+
+@media (min-width: 1024px) {
+  .hero-carousel-card {
+    transform: translate(calc(-50% + var(--desktop-shift)), -50%) scale(var(--desktop-scale));
+  }
+}
+
