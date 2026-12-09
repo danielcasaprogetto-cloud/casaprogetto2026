@@ -144,7 +144,7 @@ const Homepage = () => {
 
 
       {/* Full-width hero slideshow */}
-      <main className="relative flex min-h-[100svh] w-full flex-col overflow-hidden bg-[#1A2B22] pt-20 pb-3">
+      <main className="relative flex min-h-0 w-full flex-col overflow-hidden bg-[#1A2B22] pt-20 pb-3 lg:min-h-[100svh]">
         <div
           className="relative mx-auto w-full overflow-hidden"
           style={{ aspectRatio: '2480 / 1754', maxWidth: 'min(100vw, 120svh, 1700px)' }}
