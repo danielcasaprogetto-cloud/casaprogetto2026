@@ -122,42 +122,43 @@ export default function Footer() {
 
                 <h3 className="text-casa-green text-lg font-playfair">Location</h3>
                 <p className="text-white/80 text-sm font-inter leading-tight">
-  <Link  
-    href="https://share.google/Pv5lv4Gs1My99p8no" 
-    target="_blank" 
-    rel="noopener noreferrer" 
-    className="hover:underline"
-  >
-    3rd floor, Hamsah A building, 3A street, near<br />
-    Ansar gallery, Al Karama, Dubai
-  </Link> 
-</p>
+                  Office hub, Dragon mart 2, Dubai
+                </p>
 
                 <h3 className="text-casa-green text-lg font-playfair">Phone</h3>
                 <p className="text-white/80 text-sm font-inter leading-tight">
-  <Link href="tel:+971543422444" className="hover:underline"> 
-    +971 54 342 2444
-  </Link>{" "} 
-  |{" "}
-  <Link href="tel:+971582924877" className="hover:underline"> 
-    +971 58 292 4877
-  </Link> 
-</p>
+                  <Link href="tel:+97144422802" className="hover:underline">
+                    044422802
+                  </Link>
+                </p>
 
                 <h3 className="text-casa-green text-lg font-playfair">Mail</h3>
                 <Link
-  href="mailto:kanchan.casaprogetto@outlook.com"
-  className="text-white/80 text-sm font-inter leading-tight hover:underline"
->
-  kanchan.casaprogetto@outlook.com
-</Link>
-                <Image
-                  src="/Images/logos123.png"
-                  alt="Al Thabat Building Contracting LLC"
-                  width={321}
-                  height={110}
-                  className="mt-6 h-auto w-64 object-contain lg:w-72"
-                />
+                  href="mailto:info@casaprogetto.com"
+                  className="text-white/80 text-sm font-inter leading-tight hover:underline"
+                >
+                  info@casaprogetto.com
+                </Link>
+
+                <div className="mt-6 w-full">
+                  <h3 className="mb-4 text-casa-green text-lg font-playfair">Sister Companies</h3>
+                  <div className="flex flex-col sm:flex-row items-center justify-center gap-5">
+                    <Image
+                      src="/Images/logos123.png"
+                      alt="Al Thabat Building Contracting LLC"
+                      width={321}
+                      height={110}
+                      className="h-auto w-64 object-contain lg:w-72"
+                    />
+                    <Image
+                      src="/Images/al-bahija-logo.png"
+                      alt="Al Bahija Building Materials Trading LLC"
+                      width={220}
+                      height={135}
+                      className="h-auto w-40 object-contain sm:w-36 lg:w-44"
+                    />
+                  </div>
+                </div>
               </div>
             </div>
 
