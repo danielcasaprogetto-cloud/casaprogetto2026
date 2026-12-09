@@ -144,10 +144,10 @@ const Homepage = () => {
 
 
       {/* Full-width hero slideshow */}
-      <main className="relative w-full overflow-hidden pt-20 pb-6 sm:pt-24 sm:pb-8 lg:pt-8 lg:pb-12" style={{ backgroundColor: '#1A2B22' }}>
+      <main className="relative flex min-h-[100svh] w-full flex-col overflow-hidden bg-[#1A2B22] pt-20 pb-3">
         <div
           className="relative mx-auto w-full overflow-hidden"
-          style={{ aspectRatio: '2480 / 1754', maxWidth: 'min(100vw, 145vh, 1700px)' }}
+          style={{ aspectRatio: '2480 / 1754', maxWidth: 'min(100vw, 120svh, 1700px)' }}
           role="region"
           aria-label="Casa Progetto featured slides"
           aria-live="off"
@@ -188,7 +188,7 @@ const Homepage = () => {
           })}
         </div>
 
-        <div className="mt-4 flex items-center justify-center gap-3" role="group" aria-label="Choose a featured slide">
+        <div className="mt-2 flex items-center justify-center gap-3" role="group" aria-label="Choose a featured slide">
           {heroSlides.map((slide, index) => {
             const isActive = activeHeroSlide === index;
 

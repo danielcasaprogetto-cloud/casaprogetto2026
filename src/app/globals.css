@@ -33,4 +33,3 @@ body {
     transform: translate(calc(-50% + var(--desktop-shift)), -50%) scale(var(--desktop-scale));
   }
 }
-
