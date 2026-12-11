@@ -131,6 +131,15 @@ export default function Footer() {
                     044422802
                   </Link>
                 </p>
+                <p className="text-white/80 text-sm font-inter leading-tight">
+                  <Link href="tel:+971543422444" className="hover:underline">
+                    +971 54 342 2444
+                  </Link>
+                  <span className="mx-2">|</span>
+                  <Link href="tel:+971582924877" className="hover:underline">
+                    +971 58 292 4877
+                  </Link>
+                </p>
 
                 <h3 className="text-casa-green text-lg font-playfair">Mail</h3>
                 <Link
